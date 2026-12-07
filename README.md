@@ -35,3 +35,13 @@ Install Python 3.12, then run:
 
     pip install -r requirements.txt
     python -m streamlit run app.py
+    ## Excel validation
+[Download the formula-based Excel workbook](Visa_DCF_Validation.xlsx).
+
+The workbook reproduces the baseline five-year DCF using spreadsheet
+formulas. At a 9% discount rate, its results match the Python app:
+$396.17 billion enterprise value and $207.31 per equivalent share.
+
+This checks calculation consistency, not the accuracy of forecast
+assumptions. Optional shareholder adjustments and the WACC calculation
+are outside this workbook's scope.
